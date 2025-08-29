@@ -1,7 +1,7 @@
 
 -- CREATE DATABASE services
 
-CREATE TABLE providers
+CREATE TABLE providers 
 (
     id integer unsigned AUTO_INCREMENT PRIMARY KEY,
     name varchar(255) NOT NULL,
@@ -28,4 +28,5 @@ CREATE TABLE bookings
     queries varchar(255) NOT NULL
 );
 
+//this methodd use sqlite3 sqll code privide andd booking userr needed//
 
